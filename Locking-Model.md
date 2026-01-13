@@ -182,8 +182,3 @@ Doporučení:
 
 ---
 
-## 10. Souvislosti
-
-* **Akubra.md** – role Akubry a přehled API
-* **Processing-Index.md** – práce se strukturou dokumentů
-* **Data-Model.md** – FOXML, RELS-EXT a hierarchie objektů
