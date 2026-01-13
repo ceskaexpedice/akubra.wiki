@@ -156,6 +156,10 @@ Akubra je navržena pro provoz v prostředí, kde nad jedním repozitářem prac
 
 ### Základní principy
 
+* zamykani se konfiguruje pomoci HazelcastConfiguration
+* pri neuvedeni konfigurace Akubra pracuje bez zamku. Pozor! Ma smysl pouze pro jednoduche aplikace
+* 
+* Nasledujici body plati za predpokladu pouziti HazelcastConfiguration:
 * zamykání je **povinné pouze pro kritické operace**,
 * čtecí operace nejsou obecně zamykány,
 * zápisové operace (ingest, update) mají zamykání vestavěné.
@@ -215,8 +219,6 @@ které je určeno zejména pro:
 * administrační nástroje,
 * služby pracující se strukturou dokumentů.
 
-Podrobnosti jsou popsány na stránce **Processing-Index.md**.
-
 ---
 
 ## 7. Vztah k datovému modelu
@@ -230,7 +232,6 @@ Akubra je obecně **nezávislá na konkrétním datovém modelu**, nicméně v K
 Viz:
 
 * `Data-Model.md`
-* `RDF-Relations.md`
 
 ---
 
