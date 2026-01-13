@@ -230,7 +230,7 @@ Akubra je obecně **nezávislá na konkrétním datovém modelu**, nicméně v K
 
 Viz:
 
-* `Data-Model.md`
+* [Datovy model](Data-Model)
 
 ---
 
