@@ -64,9 +64,10 @@ Hazelcast zajišťuje, že:
 
 ### Povinnost použití
 
+* Neni povinny pro jednoduche aplikace bez paralelniho pristupu k repository
+* v produkčním prostředí je jeho použití považováno za povinné:
 * Hazelcast locks server je **nutný pro zápisové operace**,
 * bez něj není garantována konzistence repozitáře,
-* v produkčním prostředí je jeho použití považováno za povinné.
 
 ---
 
