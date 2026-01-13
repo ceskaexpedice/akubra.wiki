@@ -52,7 +52,7 @@ Tento přístup:
 
 Akubra používá externí službu:
 
-* **hazelcast-locks-server**
+* **[Hazelcast locks server](https://github.com/ceskaexpedice/hazelcast-locks-server)**
 
 pro implementaci **distribuovaných pojmenovaných zámků**.
 
