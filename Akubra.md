@@ -158,7 +158,6 @@ Akubra je navržena pro provoz v prostředí, kde nad jedním repozitářem prac
 
 * zamykani se konfiguruje pomoci HazelcastConfiguration
 * pri neuvedeni konfigurace Akubra pracuje bez zamku. Pozor! Ma smysl pouze pro jednoduche aplikace
-* 
 * Nasledujici body plati za predpokladu pouziti HazelcastConfiguration:
 * zamykání je **povinné pouze pro kritické operace**,
 * čtecí operace nejsou obecně zamykány,
