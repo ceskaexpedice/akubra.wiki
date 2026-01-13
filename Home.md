@@ -1,4 +1,4 @@
-# Akubra Repository – Wiki
+# Akubra Repository
 
 Tato wiki dokumentuje modul **Akubra repository**, Java knihovnu určenou pro ukládání, správu a dotazování digitálních objektů ve **Fedora/Akubra filesystemovém repozitáři**.
 
