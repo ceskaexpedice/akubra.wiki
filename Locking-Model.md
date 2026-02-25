@@ -135,23 +135,7 @@ Zámky získané těmito metodami:
 
 ---
 
-## 7. Read vs. Write lock
-
-### Read lock
-
-* používá se výjimečně,
-* vhodný při složitějších konzistentních čteních,
-* běžné čtení repozitáře jej nepotřebuje.
-
-### Write lock
-
-* chrání zápisové operace,
-* blokuje souběžné zápisy nad stejným klíčem,
-* může být kombinován s read locky.
-
----
-
-## 8. Výkonové dopady
+## 7. Výkonové dopady
 
 Zamykání v Akubře je navrženo tak, aby:
 
@@ -167,7 +151,7 @@ Doporučení:
 
 ---
 
-## 9. Typické chyby a doporučení
+## 8. Typické chyby a doporučení
 
 ### Časté chyby
 
